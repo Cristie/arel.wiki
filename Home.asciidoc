@@ -1,4 +1,4 @@
-Welcome to the [arel](https://github.com/Cristie/arel) Wiki.
+Welcome to the https://github.com/Cristie/arel[arel] Wiki.
 
 
 Copyright(c) Christine Sindelar. All Rights Reserved.
